@@ -5,19 +5,29 @@ My goal with this project is to make a stack implementation of the towers of han
 here is what I imagine a text based solution would look like:
 
 Blank:
-----------|
-----------|
-----------|
+
+|----------|
+
+|----------|
+
+|----------|
 
 
 next:
-3-2-1-----|
-----------|
-----------|
+
+|3-2-1-----|
+
+|----------|
+
+|----------|
 
 next:
-3-2-------|
-----------|
-1---------|
+
+|3-2-------|
+
+|----------|
+
+|1---------|
+
 
 ...(and so on)
